@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8"/>
+        <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+        <meta content="Contact Me — Adham's personal portfolio." name="description"/>
+        <title>Contact Me | Adham.</title>
+        <link href="styles/main.css" rel="stylesheet"/>
+        <script defer="" src="scripts/main.js"></script>
+    </head>
+    <body id="top">
+        <span class="scroll-progress" id="scroll-progress" aria-hidden="true"></span>
+        <a class="skip-link" href="#main">Skip to content</a>
+        <!-- Header and navigation -->
+        <header class="site-header">
+            <a class="brand" href="index.html">adamadham<span>.</span></a>
+            <nav aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Me</a>
+                <a href="education.html">Education</a>
+                <a href="gallery.html">Gallery</a>
+                <a aria-current="page" href="contact.html">Contact Me</a>
+            </nav>
+            <span class="header-note">PERSONAL PORTFOLIO</span>
+        </header>
+        <main class="container" id="main">
+            <header class="page-heading">
+                <p class="eyebrow">04 / CONTACT ME</p>
+                <h1>Let's get<br/><em>in touch.</em></h1>
+                <p class="intro">Have a question or want to say hello? I'd love to hear from you.</p>
+            </header>
+            <section class="split contact-grid">
+                <article class="contact-card">
+                    <p class="eyebrow">SAY HELLO</p>
+                    <h2>Drop me a message.</h2>
+                    <p>For enquiries about my personal website or academic work, you can reach me by email.</p>
+                    <a class="email" href="mailto:2024276484@student.uitm.edu.my">2024276484@student.uitm.edu.my ↗</a>
+                    <p class="small">Kuala Lipis, Pahang · Malaysia</p>
+                </article>
+                <article class="panel">
+                    <h2>Write a message.</h2>
+                    <p class="small">This form opens your email application with your message. Nothing is sent until you choose to send it there.</p>
+                    <form action="mailto:2024276484@student.uitm.edu.my" enctype="text/plain" id="contact-form" method="post">
+                        <label for="name">Your name</label>
+                        <input autocomplete="name" id="name" name="name" required="" type="text"/>
+                        <label for="email">Your email</label>
+                        <input autocomplete="email" id="email" name="email" required="" type="email"/>
+                        <label for="subject">Subject</label>
+                        <select id="subject" name="subject">
+                            <option>General enquiry</option>
+                            <option>Website feedback</option>
+                            <option>Academic enquiry</option>
+                        </select>
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" required="" rows="5"></textarea>
+                        <button class="button" type="submit">Open email draft ↗</button>
+                        <p class="small" id="form-status" role="status"></p>
+                    </form>
+                </article>
+            </section>
+        </main>
+        <footer class="site-footer">
+            <section class="footer-inner">
+                <a class="brand" href="index.html">adamadham<span>.</span></a>
+                <p>© 2026 Muhammad Adam Adham bin A Ramli.<br/>Personal portfolio · UiTM · Updated 12 December 2026.</p>
+                <a href="#top">Back to top ↑</a>
+            </section>
+        </footer>
+    </body>
+</html>
